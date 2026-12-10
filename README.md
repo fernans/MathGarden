@@ -27,7 +27,7 @@ For security reasons, some parts of the project may have been edited or removed.
 
 **Open the source project:** open the `MathGarden` folder with Unity 6000.0.33f1 and play the `INICIO` scene.
 
-> **Large files / multimedia assets**: files and builds that do not belong in the repository tree are distributed from the **Releases** tab: `MathGarden_Windows.zip` (Windows build) and `MathGarden_Gameplay.mp4` (gameplay video). Extract the ZIP into any folder, preserving the folder structure, then run `MathGarden.exe`.
+> **Large files / multimedia assets**: files and builds that do not belong in the repository tree are distributed from the **Releases** tab: `MathGarden_Windows.zip` (Windows build) and `MathGarden_Gameplay.mp4` (full-quality gameplay video). Extract the ZIP into any folder, preserving the folder structure, then run `MathGarden.exe`. The in-browser player (`gameplay.html`) uses a compressed preview; the full-quality original is the Release asset.
 
 ## Disclaimer
 
@@ -66,7 +66,7 @@ Por motivos de seguridad, es posible que algunas partes se encuentren editadas o
 
 **Abrir el proyecto fuente:** abre la carpeta `MathGarden` con Unity 6000.0.33f1 y reproduce la escena `INICIO`.
 
-> **Archivos grandes / recursos multimedia**: los archivos y builds que no corresponden al árbol del repositorio se distribuyen en la pestaña **Releases**: `MathGarden_Windows.zip` (build de Windows) y `MathGarden_Gameplay.mp4` (vídeo de gameplay). Extrae el ZIP en cualquier carpeta manteniendo la estructura de carpetas y ejecuta `MathGarden.exe`.
+> **Archivos grandes / recursos multimedia**: los archivos y builds que no corresponden al árbol del repositorio se distribuyen en la pestaña **Releases**: `MathGarden_Windows.zip` (build de Windows) y `MathGarden_Gameplay.mp4` (vídeo de gameplay en alta calidad). Extrae el ZIP en cualquier carpeta manteniendo la estructura de carpetas y ejecuta `MathGarden.exe`. El reproductor del navegador (`gameplay.html`) usa una previsualización comprimida; el original de alta calidad es el asset del Release.
 
 ## Aviso
 
