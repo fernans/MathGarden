@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MathGarden — Gameplay</title>
+    <link rel="shortcut icon" href="TemplateData/favicon.ico" />
+    <style>
+      :root { color-scheme: dark; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 18px;
+        padding: 24px;
+        background: radial-gradient(circle at 50% 20%, #2f4f3f, #14251c 70%);
+        color: #f2f7f0;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        text-align: center;
+      }
+      h1 { margin: 0; font-size: 1.5rem; font-weight: 700; letter-spacing: .3px; }
+      p { margin: 0; max-width: 720px; font-size: .92rem; opacity: .85; line-height: 1.5; }
+      .player {
+        width: min(100%, 960px);
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 12px 40px rgba(0,0,0,.5);
+        background: #000;
+      }
+      video { display: block; width: 100%; height: auto; }
+      .links { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+      .links a {
+        display: inline-block;
+        padding: 10px 18px;
+        border-radius: 999px;
+        font-size: .9rem;
+        font-weight: 600;
+        text-decoration: none;
+        color: #14251c;
+        background: #9fe870;
+        transition: transform .15s ease, background .15s ease;
+      }
+      .links a.secondary { background: transparent; color: #cfe9c6; border: 1px solid #4f7a58; }
+      .links a:hover { transform: translateY(-1px); background: #b4f387; }
+      .links a.secondary:hover { background: rgba(159,232,112,.12); }
+      small { opacity: .65; font-size: .78rem; }
+    </style>
+  </head>
+  <body>
+    <h1>▶ MathGarden — Gameplay</h1>
+    <p>
+      Full gameplay video (English below / español al final). The video streams from the
+      release asset; if your browser cannot play it inline, use the download button.
+    </p>
+    <div class="player">
+      <video controls preload="metadata" playsinline>
+        <source src="https://github.com/fernans/MathGarden/releases/download/v1.0.0/MathGarden_Gameplay.mp4" type="video/mp4" />
+        Your browser does not support embedded video. You can
+        <a href="https://github.com/fernans/MathGarden/releases/download/v1.0.0/MathGarden_Gameplay.mp4">download the video</a>.
+      </video>
+    </div>
+    <div class="links">
+      <a href="./">▶ Play in browser</a>
+      <a class="secondary" href="https://github.com/fernans/MathGarden/releases/download/v1.0.0/MathGarden_Gameplay.mp4">Download video (.mp4)</a>
+      <a class="secondary" href="https://github.com/fernans/MathGarden/releases">All releases</a>
+    </div>
+    <p>
+      Vídeo de gameplay completo. Se reproduce desde el asset del Release; si tu navegador no
+      puede reproducirlo en línea, usa el botón de descarga.
+    </p>
+    <small>MathGarden is shared only for educational purposes.</small>
+  </body>
+</html>

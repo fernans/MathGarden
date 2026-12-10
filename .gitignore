@@ -1,0 +1,43 @@
+# Unity generated / intermediate (root only, so docs/Build stays tracked)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Mm]emoryCaptures/
+/[Uu]ser[Ss]ettings/
+/[Rr]ecordings/
+
+# Build outputs (released as GitHub Release assets / Pages)
+/_builds_/
+
+# Auto-generated IDE / build project files
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Visual Studio / Rider / VS Code user files
+.vs/
+.idea/
+*.user
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Crash / temp
+sysinfo.txt
+*.stackdump
+crashlytics-build.properties

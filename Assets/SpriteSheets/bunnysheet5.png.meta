@@ -1,0 +1,631 @@
+fileFormatVersion: 2
+guid: 2376e997822ca5843b159f6dd025c237
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 444111797852221278
+    second: bunnysheet5_0
+  - first:
+      213: 7977435031334894272
+    second: bunnysheet5_1
+  - first:
+      213: -3348856246090889719
+    second: bunnysheet5_2
+  - first:
+      213: 4653676723318331041
+    second: bunnysheet5_3
+  - first:
+      213: -5482664134182839463
+    second: bunnysheet5_4
+  - first:
+      213: -2242379734599970852
+    second: bunnysheet5_5
+  - first:
+      213: 3123300321099728854
+    second: bunnysheet5_6
+  - first:
+      213: 7434113628398826867
+    second: bunnysheet5_7
+  - first:
+      213: 2060990041794518466
+    second: bunnysheet5_8
+  - first:
+      213: 5672977028431016932
+    second: bunnysheet5_9
+  - first:
+      213: -5349491637534667418
+    second: bunnysheet5_10
+  - first:
+      213: 7680802109023076327
+    second: bunnysheet5_11
+  - first:
+      213: 8448685036910516125
+    second: bunnysheet5_12
+  - first:
+      213: -95336567041038329
+    second: bunnysheet5_13
+  - first:
+      213: -7433593249684275589
+    second: bunnysheet5_14
+  - first:
+      213: 3261707608684854505
+    second: bunnysheet5_15
+  - first:
+      213: 6077385878122362404
+    second: bunnysheet5_16
+  - first:
+      213: 545243366331958610
+    second: bunnysheet5_17
+  - first:
+      213: -418294001531983399
+    second: bunnysheet5_18
+  - first:
+      213: 3763927603246310543
+    second: bunnysheet5_19
+  - first:
+      213: 816408920872918970
+    second: bunnysheet5_20
+  - first:
+      213: 6075835992053466013
+    second: bunnysheet5_21
+  - first:
+      213: 2847634463238158637
+    second: bunnysheet5_22
+  - first:
+      213: -2814134884403579876
+    second: bunnysheet5_23
+  - first:
+      213: -2162653779365081872
+    second: bunnysheet5_24
+  - first:
+      213: 3252560904565458319
+    second: bunnysheet5_25
+  - first:
+      213: -8285695277251522309
+    second: bunnysheet5_26
+  - first:
+      213: 1435523438162670576
+    second: bunnysheet5_27
+  - first:
+      213: -8383891638086258376
+    second: bunnysheet5_28
+  - first:
+      213: -3212677609307287835
+    second: bunnysheet5_29
+  - first:
+      213: 3252048469076205447
+    second: bunnysheet5_30
+  - first:
+      213: -343370808665093336
+    second: bunnysheet5_31
+  - first:
+      213: -700207145760663714
+    second: bunnysheet5_32
+  - first:
+      213: -4936271636093614513
+    second: bunnysheet5_33
+  - first:
+      213: 4578631914151116224
+    second: bunnysheet5_34
+  - first:
+      213: 1928339614897261173
+    second: bunnysheet5_35
+  - first:
+      213: 8521447220711725582
+    second: bunnysheet5_36
+  - first:
+      213: 7303999413890607161
+    second: bunnysheet5_37
+  - first:
+      213: -3661191244736521179
+    second: bunnysheet5_38
+  - first:
+      213: -6769030072722897377
+    second: bunnysheet5_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bunnysheet5_2
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 248
+        width: 21
+        height: 28
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90687e7bcf87681d0800000000000000
+      internalID: -3348856246090889719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bunnysheet5_3
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 248
+        width: 21
+        height: 29
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a694e8d25e259040800000000000000
+      internalID: 4653676723318331041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bunnysheet5_4
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 248
+        width: 21
+        height: 33
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95bd143b40aa9e3b0800000000000000
+      internalID: -5482664134182839463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bunnysheet5_5
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 251
+        width: 21
+        height: 27
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf42a3138771e0e0800000000000000
+      internalID: -2242379734599970852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bunnysheet5_12
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 160
+        width: 21
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d97953c2742cf3570800000000000000
+      internalID: 8448685036910516125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bunnysheet5_13
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 159
+        width: 21
+        height: 33
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708e96bb5eb4daef0800000000000000
+      internalID: -95336567041038329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bunnysheet5_14
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 156
+        width: 21
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7eb3d3035296d890800000000000000
+      internalID: -7433593249684275589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bunnysheet5_15
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 159
+        width: 21
+        height: 29
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec79d0f9c9e34d20800000000000000
+      internalID: 3261707608684854505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bunnysheet5_22
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 81
+        width: 27
+        height: 29
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d297877f474d48720800000000000000
+      internalID: 2847634463238158637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bunnysheet5_23
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 82
+        width: 28
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14f6198b3f22f8d0800000000000000
+      internalID: -2814134884403579876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bunnysheet5_24
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 81
+        width: 35
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fcc9cc88d5bcf1e0800000000000000
+      internalID: -2162653779365081872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bunnysheet5_25
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 83
+        width: 31
+        height: 27
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8582fee8ea632d20800000000000000
+      internalID: 3252560904565458319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bunnysheet5_32
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 10
+        width: 27
+        height: 29
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57debf8f4d5846f0800000000000000
+      internalID: -700207145760663714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bunnysheet5_33
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 10
+        width: 28
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46cdc7b917de7bb0800000000000000
+      internalID: -4936271636093614513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bunnysheet5_34
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 10
+        width: 35
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd7e30a7719a8f30800000000000000
+      internalID: 4578631914151116224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bunnysheet5_35
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 10
+        width: 31
+        height: 27
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ac348b9a6d2ca10800000000000000
+      internalID: 1928339614897261173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bd325ce2d648d884794ac204f20c722e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bunnysheet5_12: 8448685036910516125
+      bunnysheet5_13: -95336567041038329
+      bunnysheet5_14: -7433593249684275589
+      bunnysheet5_15: 3261707608684854505
+      bunnysheet5_2: -3348856246090889719
+      bunnysheet5_22: 2847634463238158637
+      bunnysheet5_23: -2814134884403579876
+      bunnysheet5_24: -2162653779365081872
+      bunnysheet5_25: 3252560904565458319
+      bunnysheet5_3: 4653676723318331041
+      bunnysheet5_32: -700207145760663714
+      bunnysheet5_33: -4936271636093614513
+      bunnysheet5_34: 4578631914151116224
+      bunnysheet5_35: 1928339614897261173
+      bunnysheet5_4: -5482664134182839463
+      bunnysheet5_5: -2242379734599970852
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
